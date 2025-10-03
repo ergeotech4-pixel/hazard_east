@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <title>Hazard map_East pit</title>
+  <style>
+
+    body { 
+      font-family: Arial, sans-serif; 
+      margin: 0;
+      display: flex;
+      justify-content: center;
+    }
+    .container { 
+      position: relative; 
+      display: inline-block; 
+    }
+    .hotspot {
+      position: absolute;
+      width: 60px; height: 20px;
+      background: transparent;
+      cursor: pointer;  
+    }
+    .popup {
+      position: absolute;
+      background: #fff;
+      border: 3px solid red;     /* Улаан хүрээ */
+      padding: 10px;
+      width: 1000px;       
+      box-shadow: 2px 2px 5px #aaa;
+      z-index: 10;
+      opacity: 0;                
+      pointer-events: none;      
+      transform: translateY(30px);
+      transition: opacity 0.5s ease, transform 0.5s ease;
+    }
+    .popup.show {
+      opacity: 1;
+      pointer-events: auto;      
+      transform: translateY(0); 
+    }
+    .popup h3 {
+      font-size: 20px;           
+      background: orange;        
+      padding: 5px;
+      margin: -10px -10px 10px -10px; 
+      color: #000;
+    }
+    .popup img { width: 100%; margin-top: 5px; }
+    .close {
+      color: black;
+      cursor: pointer;
+      float: right;
+      font-size: 48px;           
+      font-weight: bold;
+      }
+  </style>
+  <script>
+    function openPopup(id) {
+      document.getElementById(id).classList.add('show');
+    }
+    function closePopup(id) {
+      document.getElementById(id).classList.remove('show');
+    }
+  </script>
+</head>
+<body>
+  <div class="container">
+    <!-- Суурь зураг -->
+    <img src="PLAN.JPG" width="1000">
+
+    <!-- Аюул-8 -->
+    <div class="hotspot" style="left:625px; top:267px;" onclick="openPopup('Аюул-8')"></div>
+    <div id="Аюул-8" class="popup" style="left:0; top:30px;">
+      <span class="close" onclick="closePopup('Аюул-8')">[x]</span>
+      <h3>Аюул-8</h3>
+      <p>
+       Уурхайн урд хананы 1560м-н түвшинд аюулгүйн тавцангийн ирмэгээс цууралт үүсэж, гулсалт явагдсан. Нуралт үүссэн хананы өндөр 28м, 1-2м суулт өгсөн бөгөөд 95м орчим урттай. Нуралт, цууралт нь хагарлын тогтворгүй бүс дэх G500 нүүрсний үеллийн дагуу явагдсан. Тухайн бүст тодорхойлсон аюултай бүсийн хүрээ рүү нэвтэрч ажиллахыг хориглоно. Хэрэв нэвтэрч ажиллах тохиолдолд заавал геотехникийн инженерийн зөвлөмж дор эрсдэлийн үнэлгээг хийсний дараа ажлыг эхлүүлэх. Аюултай бүсийн ойр орчимд тэсэлгээний ажил явагдах бол тэсэлгээний дараах үзлэг шалгалтыг нарийвчлан хийх.
+
+      <img src="Аюул-8.jpg" alt="Аюул-8 зураг">
+    </div>
+
+    <!-- Аюул-7 -->
+    <div class="hotspot" style="left:338px; top:529.4px;" onclick="openPopup('Аюул-7')"></div>
+    <div id="Аюул-7" class="popup" style="left:0; top:30px;">
+      <span class="close" onclick="closePopup('Аюул-7')">[x]</span>
+      <h3>Аюул-7</h3>
+      <p>
+Уурхайн урд хананы аюулгүйн тавцангийн ирмэгээр үүссэн хагарал нь гадаргын усны урсцаар идэгдэж, 20м орчим урттай нуралт үүссэн. Уг хана нь 10м өндөртэй газрын гадаргуутай ойр. Тухайн хэсэгт геотехникийн инженер болон уурхайн мастерууд тогтмол хяналт тавьж ажиллах.
+      </p>
+      <img src="Аюул-7.jpg" alt="Аюул-7  зураг">
+    </div>
+
+    <!-- Аюул-6 -->
+    <div class="hotspot" style="left:497.1px; top:425.4px;" onclick="openPopup('Аюул-6')"></div>
+    <div id="Аюул-6" class="popup" style="left:0; top:30px;">
+      <span class="close" onclick="closePopup('Аюул-6')">[x]</span>
+      <h3>Аюул-6</h3>
+      <p>
+     Уурхайн урд хэсгийн хажуу налуугийн суналын дагуух геологийн хагарлын бүсийн нөлөөтэй босоо үеллийн хавтгай дайрч буй хажуу налуугийн аюулгүйн тавцан дээр цууралт үүссэн. Үүссэн цууралт нь 150м орчим үргэлжилнэ. Мөн эрсдэлтэй хажуу налуугийн дээд ирмэгээр үүссэн цууралт нь тасралттай байдлаар 50м орчим үргэлжилнэ. Эрсдэлтэй хажуу налуугийн дээд ирмэгээр ажиглагдсан цууралт дээр геотехникийн мониторингийн багаж CM-22 байршуулсан. Тухайн эрсдэлтэй бүсийн доор ажиллахдаа JHA хийж ажиллах шаардлагатай.
+
+      </p>
+      <img src="Аюул-6.jpg" alt="Аюул-6 зураг">
+    </div>
+
+    <!-- Аюул-4 -->
+    <div class="hotspot" style="left:151.2px; top:519.3px;" onclick="openPopup('Аюул-4')"></div>
+    <div id="Аюул-4" class="popup" style="left:0; top:30px;">
+      <span class="close" onclick="closePopup('Аюул-4')">[x]</span>
+      <h3>Аюул-4</h3>
+      <p>
+        Хажуугийн нүүр болон ирмэг хэсэгт босоо хагарлын нөлөөгөөр цууралт үүссэн. Хажуугийн өндөр 50м бөгөөд сул чулуу болон материал доош унах эрсдэлтэй. Хажуу налуугийн доод хэсэгт ажиллахдаа аюулгүйн зай авч олборлолт, тээвэрлэлт хийх, хамгаалалтын хөмсгийг паспортын дагуу тавих.
+
+      </p>
+      <img src="Аюул-4.jpg" alt="Аюул-4 зураг">
+    </div>
+
+    <!-- Аюул-3 -->
+    <div class="hotspot" style="left:192.7px; top:622.1px;" onclick="openPopup('Аюул-3')"></div>
+    <div id="Аюул-3" class="popup" style="left:0; top:30px;">
+      <span class="close" onclick="closePopup('Аюул-3')">[x]</span>
+      <h3>Аюул-3</h3>
+      <p>
+         Хажуугийн нүүр болон ирмэг хэсэгт босоо хагарлын нөлөөгөөр цууралт үүссэн. Хажуугийн өндөр 50м бөгөөд сул чулуу болон материал доош унах эрсдэлтэй. Хажуу налуугийн доод хэсэгт ажиллахдаа аюулгүйн зай авч олборлолт, тээвэрлэлт хийх, хамгаалалтын хөмсгийг паспортын дагуу тавих.
+
+      </p>
+      <img src="Аюул-3.jpg" alt="Аюул-3 зураг">
+    </div>
+
+    <!-- Аюул-2 -->
+    <div class="hotspot" style="left:265px; top:565.3px;" onclick="openPopup('Аюул-2')"></div>
+    <div id="Аюул-2" class="popup" style="left:0; top:30px;">
+      <span class="close" onclick="closePopup('Аюул-2')">[x]</span>
+      <h3>Аюул-2</h3>
+      <p>
+      Хажуугийн нүүр болон ирмэг хэсэгт босоо хагарлын нөлөөгөөр цууралт үүссэн. Хажуугийн өндөр 50м бөгөөд сул чулуу болон материал доош унах эрсдэлтэй. Хажуу налуугийн доод хэсэгт ажиллахдаа аюулгүйн зай авч олборлолт, тээвэрлэлт хийх, хамгаалалтын хөмсгийг паспортын дагуу тавих.
+      </p>
+      <img src="Аюул-2.jpg" alt="Аюул-2 зураг">
+    </div>
+
+
+  </div>
+</body>
+</html>
